@@ -1,0 +1,406 @@
+{
+  "homePage": {
+    "title": "Unleash Your Creativity",
+    "subtitle": "Arts & Crafts • Dance • Guitar",
+    "backgroundImage": "/images/background pic.jpg"
+  },
+  "process": {
+    "title": "Our Process",
+    "steps": [
+      {
+        "id": 1,
+        "number": "1",
+        "title": "Choose Your Service",
+        "description": "Select whether you want Arts, Dance, Guitar, or another creative session."
+      },
+      {
+        "id": 2,
+        "number": "2",
+        "title": "Select Timeslot & People",
+        "description": "Pick a convenient time and specify the number of participants."
+      },
+      {
+        "id": 3,
+        "number": "3",
+        "title": "Book the Studio",
+        "description": "Reserve your spot with just a few clicks through our booking system."
+      },
+      {
+        "id": 4,
+        "number": "4",
+        "title": "Get Confirmation",
+        "description": "Receive instant confirmation with all details — you're ready to create!"
+      }
+    ]
+  },
+  "about": {
+    "title": "About Us",
+    "content": "At Art Studio, creativity knows no bounds! From the splash of paint to the rhythm of dance and the strum of guitar strings, we help you explore your passions in a vibrant and supportive space."
+  },
+  "testimonials": {
+    "title": "What Our Students Say",
+    "items": [
+      {
+        "id": 1,
+        "name": "Ayesha",
+        "image": "/images/ayesha testimonial.jpeg",
+        "quote": "The art classes opened my imagination like never before!"
+      },
+      {
+        "id": 2,
+        "name": "Omar",
+        "image": "/images/Omar testimonial.jpeg",
+        "quote": "Dance lessons boosted my confidence and energy!"
+      },
+      {
+        "id": 3,
+        "name": "Zara",
+        "image": "/images/zara testimonial.jpeg",
+        "quote": "I can now play my favorite songs on guitar. Amazing experience!"
+      }
+    ]
+  },
+  "servicesPage": {
+    "title": "Our Expertise",
+    "services": [
+      {
+        "id": 1,
+        "title": "Painting Classes",
+        "description": "Learn glass painting, pottery, and tote bag painting with our expert instructors. Express your creativity in a relaxed and inspiring studio atmosphere.",
+        "image": "/images/s1.jpg",
+        "link": "/painting",
+        "buttonText": "Explore Painting"
+      },
+      {
+        "id": 2,
+        "title": "Guitar Classes",
+        "description": "Master the art of guitar playing with structured lessons tailored for beginners and advanced learners alike. Discover rhythm, melody, and passion in every chord.",
+        "image": "/images/s4.jpg",
+        "link": "/guitar",
+        "buttonText": "Explore Guitar",
+        "reverse": true
+      },
+      {
+        "id": 3,
+        "title": "Dance Classes",
+        "description": "Express yourself through movement in our dance classes. From classical to contemporary, find your style and build confidence on the dance floor.",
+        "image": "/images/s11.jpg",
+        "link": "/dance",
+        "buttonText": "Explore Dance"
+      }
+    ],
+    "whyChooseUs": {
+      "title": "Why Choose Us",
+      "reasons": [
+        {
+          "id": 1,
+          "title": "Creative Environment",
+          "description": "We provide a relaxed and inspiring studio for all learners."
+        },
+        {
+          "id": 2,
+          "title": "Expert Instructors",
+          "description": "Learn from professionals with years of teaching experience."
+        },
+        {
+          "id": 3,
+          "title": "Personalized Learning",
+          "description": "Small group sizes ensure personal attention and guidance."
+        }
+      ]
+    }
+  },
+  "paintingPage": {
+    "hero": {
+      "title": "Painting Classes",
+      "subtitle": "pottery . Glass painting . ToteBag painting",
+      "backgroundImage": "/images/s6.jpg"
+    },
+    "intro": {
+      "title": "About Our Painting Classes",
+      "content": "Our painting classes are designed to nurture creativity in a calm and inspiring environment. From traditional pottery painting to modern tote bag design, we offer something for everyone.",
+      "image": "/images/s6.jpg"
+    },
+    "categories": [
+      {
+        "id": 1,
+        "title": "Pottery Painting",
+        "description": "Our pottery class invites you to explore the joy of working with clay. Learn hand-building and wheel-throwing techniques step by step. You'll create bowls, mugs, and decorative pieces with your own style. Perfect for beginners or anyone wanting a relaxing, creative outlet.",
+        "image": "/images/s7.jpg"
+      },
+      {
+        "id": 2,
+        "title": "Glass Painting",
+        "description": "Discover the beauty of colors shining through glass art. In this class, you'll paint on glass surfaces using vibrant paints. Techniques for outlining and filling bring designs to life. Your finished piece makes a stunning decoration or gift.",
+        "image": "/images/s8.jpg"
+      },
+      {
+        "id": 3,
+        "title": "Tote Bag Painting",
+        "description": "Express your personality with a custom hand-painted tote bag. This workshop teaches simple design and painting techniques. You'll work with fabric paints to create bold, lasting designs. Leave with a practical bag that's truly one of a kind.",
+        "image": "/images/s9.png"
+      }
+    ],
+    "gallery": {
+      "title": "Gallery",
+      "images": [
+        "/images/s16.jpg",
+        "/images/s13.jpg",
+        "/images/s15.jpg",
+        "/images/s15.jpg",
+        "/images/s16.jpg",
+        "/images/s1.jpg"
+      ]
+    },
+    "schedule": {
+      "title": "Class Schedule",
+      "classes": [
+        {
+          "id": 1,
+          "time": "Monday 5:00 PM",
+          "instructor": "Ayesha",
+          "level": "Beginner",
+          "duration": "1 hour"
+        },
+        {
+          "id": 2,
+          "time": "Wednesday 6:00 PM",
+          "instructor": "Omar",
+          "level": "Intermediate",
+          "duration": "1.5 hours"
+        },
+        {
+          "id": 3,
+          "time": "Friday 7:00 PM",
+          "instructor": "Zara",
+          "level": "Advanced",
+          "duration": "2 hours"
+        },
+        {
+          "id": 4,
+          "time": "Sunday 4:00 PM",
+          "instructor": "Ali",
+          "level": "Mixed (All Levels)",
+          "duration": "1.5 hours"
+        }
+      ]
+    }
+   
+  },
+  "dancePage": {
+    "hero": {
+      "title": "Dance with Passion",
+      "subtitle": "Find your rhythm. Express your style. Join our community today.",
+      "backgroundImage": "/images/studio pic.jpeg"
+    },
+    "description": {
+      "title": "About Our Dance Classes",
+      "content": "Our dance classes blend rhythm, movement, and self-expression in a supportive environment. From beginners learning their first steps to advanced dancers mastering complex routines, we make sure every student finds their groove. Join us to enhance flexibility, fitness, and confidence — all while having fun!",
+      "image": "/images/s11.jpg"
+    },
+
+     "video": {
+      "title": "Watch Our Dance Performance",
+      "description": "See our students showcase their amazing dance moves and techniques",
+      "youtubeId": "zG7FqYp6l6E"
+    },
+    "gallery": {
+      "title": "Gallery",
+      "items": [
+        {
+          "image": "/images/dance class 1.jpeg",
+          "caption": "Beginners"
+        },
+        {
+          "image": "/images/dance class 2.jpeg",
+          "caption": "Intermediate"
+        },
+        {
+          "image": "/images/dance class 3.jpeg",
+          "caption": "Advanced"
+        },
+        {
+          "image": "/images/dance class 4.jpeg",
+          "caption": "Workshops"
+        }
+        
+      ]
+    },
+    "schedule": {
+      "title": "Class Schedule",
+      "classes": [
+        {
+          "id": 1,
+          "time": "Monday 5:00 PM",
+          "instructor": "Sara",
+          "level": "Beginner",
+          "duration": "1 hour"
+        },
+        {
+          "id": 2,
+          "time": "Wednesday 6:00 PM",
+          "instructor": "Albert",
+          "level": "Intermediate",
+          "duration": "1.5 hours"
+        },
+        {
+          "id": 3,
+          "time": "Friday 7:00 PM",
+          "instructor": "Zara",
+          "level": "Advanced",
+          "duration": "2 hours"
+        },
+        {
+          "id": 4,
+          "time": "Sunday 4:00 PM",
+          "instructor": "Bob",
+          "level": "Mixed",
+          "duration": "1.5 hours"
+        }
+      ]
+    },
+    "styles": {
+      "title": "Our Dance Styles",
+      "items": [
+        {
+          "icon": "fas fa-music",
+          "title": "Hip-Hop",
+          "description": "High-energy choreography with urban grooves and freestyle vibes."
+        },
+        {
+          "icon": "fas fa-shoe-prints",
+          "title": "Ballet",
+          "description": "Graceful movements, posture training, and classical dance forms."
+        },
+        {
+          "icon": "fas fa-compact-disc",
+          "title": "Salsa",
+          "description": "Latin-inspired steps full of rhythm, spins, and fun energy."
+        },
+        {
+          "icon": "fas fa-star",
+          "title": "Contemporary",
+          "description": "Expressive routines blending ballet and modern movement."
+        }
+      ]
+    }
+  },
+  "guitarPage": {
+    "hero": {
+      "title": "Strum Your Story",
+      "subtitle": "From first chords to confident performances — our guitar lessons make music simple and fun.",
+      "backgroundImage": "/images/guitar cover.jpg"
+    },
+    "description": {
+      "title": "About Our Guitar Classes",
+      "content": [
+        "Our guitar classes combine hands-on practice, song-based learning and gentle music theory. Whether you want to play acoustic ballads, electric riffs, or fingerstyle pieces, we offer friendly instruction for all ages and levels. Expect small groups, supportive teachers and a welcoming studio environment.",
+        "Students learn posture, chords, strumming patterns, basic music notation, and how to play full songs. We offer loaner instruments for beginners and free practice corners during open hours."
+      ],
+      "image": "/images/studio.jpg"
+    },
+    "gallery": {
+      "title": "Gallery",
+      "items": [
+        {
+          "image": "/images/guitar1.jpg",
+          "caption": "Group Practice"
+        },
+        {
+          "image": "/images/guitar2.webp",
+          "caption": "Instructor Demo"
+        },
+        {
+          "image": "/images/guitar5.png",
+          "caption": "Beginner Friendly"
+        },
+        {
+          "image": "/images/studio.jpg",
+          "caption": "Studio Interior"
+        }
+      ]
+    },
+    "schedule": {
+      "title": "Class Schedule",
+      "classes": [
+        {
+          "id": 1,
+          "time": "Monday • 10:00 AM",
+          "instructor": "Ali",
+          "level": "Beginner",
+          "duration": "1 hour"
+        },
+        {
+          "id": 2,
+          "time": "Wednesday • 2:00 PM",
+          "instructor": "Sara",
+          "level": "Mixed",
+          "duration": "1.5 hours"
+        },
+        {
+          "id": 3,
+          "time": "Friday • 5:30 PM",
+          "instructor": "Omar",
+          "level": "Intermediate",
+          "duration": "1.5 hours"
+        },
+        {
+          "id": 4,
+          "time": "Saturday • 11:00 AM",
+          "instructor": "Zara",
+          "level": "All levels",
+          "duration": "2 hours"
+        }
+      ]
+    },
+    "styles": {
+      "title": "What We Teach",
+      "items": [
+        {
+          "icon": "fas fa-guitar",
+          "title": "Acoustic",
+          "description": "Warm, song-based lessons focused on chords and rhythm for beginners."
+        },
+        {
+          "icon": "fas fa-bolt",
+          "title": "Electric / Rock",
+          "description": "Learn power chords, riffs and basic lead techniques for rock styles."
+        },
+        {
+          "icon": "fas fa-hand-paper",
+          "title": "Fingerstyle",
+          "description": "Technique-focused lessons on fingerpicking, patterns and harmonics."
+        },
+        {
+          "icon": "fas fa-music",
+          "title": "Songwriting",
+          "description": "Turn chords into songs — basic harmony, structure and simple arrangements."
+        }
+      ]
+    }
+  },
+  "bookingsPage": {
+    "title": "Book Your Class 🎟️",
+    "subtitle": "Pick a class, choose an available slot and we'll reserve your spot. One booking at a time — quick and easy!",
+    "schedules": {
+      "dance": [
+        { "id": "dance-mon", "title": "Monday 5:00 PM", "instructor": "Sara", "level": "Beginner", "duration": "1 hour" },
+        { "id": "dance-wed", "title": "Wednesday 6:00 PM", "instructor": "Albert", "level": "Intermediate", "duration": "1.5 hours" },
+        { "id": "dance-fri", "title": "Friday 7:00 PM", "instructor": "Zara", "level": "Advanced", "duration": "2 hours" },
+        { "id": "dance-sun", "title": "Sunday 4:00 PM", "instructor": "Bob", "level": "Mixed", "duration": "1.5 hours" }
+      ],
+      "guitar": [
+        { "id": "guit-mon", "title": "Monday • 10:00 AM", "instructor": "Ali", "level": "Beginner", "duration": "1 hour" },
+        { "id": "guit-wed", "title": "Wednesday • 2:00 PM", "instructor": "Sara", "level": "Mixed", "duration": "1.5 hours" },
+        { "id": "guit-fri", "title": "Friday • 5:30 PM", "instructor": "Omar", "level": "Intermediate", "duration": "1.5 hours" },
+        { "id": "guit-sat", "title": "Saturday • 11:00 AM", "instructor": "Zara", "level": "All levels", "duration": "2 hours" }
+      ],
+      "painting": [
+        { "id": "paint-mon", "title": "Monday 5:00 PM", "instructor": "Ayesha", "level": "Beginner", "duration": "1 hour" },
+        { "id": "paint-wed", "title": "Wednesday 6:00 PM", "instructor": "Omar", "level": "Intermediate", "duration": "1.5 hours" },
+        { "id": "paint-fri", "title": "Friday 7:00 PM", "instructor": "Zara", "level": "Advanced", "duration": "2 hours" },
+        { "id": "paint-sun", "title": "Sunday 4:00 PM", "instructor": "Ali", "level": "Mixed (All Levels)", "duration": "1.5 hours" }
+      ]
+    }
+  }
+}
